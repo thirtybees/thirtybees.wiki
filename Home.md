@@ -12,6 +12,7 @@
   - imap
   - cURL (with TLSv1.2 support)
   - SimpleXML
+  - json
   - zip
 
 **Overview of the general goal:**
