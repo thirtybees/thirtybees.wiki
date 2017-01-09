@@ -10,7 +10,7 @@
   - GD
   - intl
   - imap
-  - cURL
+  - cURL (with TLSv1.2 support)
   - SimpleXML
   - zip
 
