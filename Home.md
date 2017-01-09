@@ -3,7 +3,16 @@
 **General server requirements:**
 
 - PHP 5.5 - PHP 7.1 fully supported
-- MariaDB support
+- Apache, nginx or IIS
+- Windows, Linux or OS X
+- MySQL + MariaDB support
+- PHP extensions:
+  - GD
+  - intl
+  - imap
+  - cURL
+  - SimpleXML
+  - zip
 
 **Overview of the general goal:**
 
