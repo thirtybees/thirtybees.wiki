@@ -1,3 +1,5 @@
+> NOTE: this roadmap doesn't get updated very often. An always up-to-date version can be found on this page: https://thirtybees.com/contribute/roadmap/
+
 # Roadmap for thirty bees to version 1.0.0
 
 **General server requirements:**
